@@ -12,14 +12,14 @@
     "test:perf": "playwright test --project perf"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@playwright/test": "1.65.1",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "@vitalscope/cli": "workspace:*",
     "@vitalscope/protocol": "workspace:*",
     "@vitalscope/sdk": "workspace:*",
     "typescript": "6.0.3",
-    "vite": "8.3.8",
+    "vite": "8.4.0",
     "web-vitals": "6.2.3"
   }
 }
